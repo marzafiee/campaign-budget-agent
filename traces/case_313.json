@@ -1,0 +1,178 @@
+{
+  "api_attempts": 0,
+  "case_id": "case_313",
+  "fallback": true,
+  "fallback_filter_counts": {
+    "confirmed_outcomes_and_cost": 3,
+    "confirmed_secondary_pass": 2,
+    "current_limits_resolved": 2,
+    "eligible_ad_scope_pairs": 3,
+    "positive_cap": 2
+  },
+  "fallback_gate_errors": [],
+  "fallback_reason": "wall_clock_deadline_fallback",
+  "finished_at": "2026-12-13T11:44:49Z",
+  "model": "gemini-3.5-flash-lite",
+  "plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "allocation_usd": 95.0,
+        "scope": {
+          "scope_id": "scope_1403"
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "allocation_usd": 65.0,
+        "scope": {
+          "scope_id": "scope_1404"
+        }
+      }
+    ],
+    "comparisons_json": [],
+    "creative_recommendations_json": [],
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "primary": {
+          "name": "cost_per_outcome",
+          "status": "confirmed",
+          "unit": "USD",
+          "value": 4.1039
+        },
+        "qualifying_outcomes": 322,
+        "scope": {
+          "scope_id": "scope_1403"
+        },
+        "secondary": {
+          "limit": 10.0,
+          "meets_limit": true,
+          "name": "substitution_rate",
+          "operator": "<=",
+          "status": "confirmed",
+          "unit": "percent",
+          "value": 6.6667
+        },
+        "spend_usd": 1321.46
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "primary": {
+          "name": "cost_per_outcome",
+          "status": "confirmed",
+          "unit": "USD",
+          "value": 5.8994
+        },
+        "qualifying_outcomes": 224,
+        "scope": {
+          "scope_id": "scope_1404"
+        },
+        "secondary": {
+          "limit": 10.0,
+          "meets_limit": true,
+          "name": "substitution_rate",
+          "operator": "<=",
+          "status": "confirmed",
+          "unit": "percent",
+          "value": 7.8947
+        },
+        "spend_usd": 1321.46
+      },
+      {
+        "ad_variant_id": "ad_84",
+        "primary": {
+          "name": "cost_per_outcome",
+          "status": "confirmed",
+          "unit": "USD",
+          "value": 3.0448
+        },
+        "qualifying_outcomes": 434,
+        "scope": {
+          "scope_id": "scope_1403"
+        },
+        "secondary": {
+          "limit": 10.0,
+          "meets_limit": false,
+          "name": "substitution_rate",
+          "operator": "<=",
+          "status": "confirmed",
+          "unit": "percent",
+          "value": 14.9533
+        },
+        "spend_usd": 1321.46
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_313.",
+        "source_id": "ad-limit_530"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_313.",
+        "source_id": "ad-limit_531"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_313.",
+        "source_id": "case_313"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_313.",
+        "source_id": "delivery_2404"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_313.",
+        "source_id": "delivery_2405"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_313.",
+        "source_id": "delivery_2406"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_313.",
+        "source_id": "outcome-report_5044"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_313.",
+        "source_id": "outcome-report_5046"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_313.",
+        "source_id": "outcome-report_5048"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_313.",
+        "source_id": "scope_1403"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_313.",
+        "source_id": "scope_1404"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_313.",
+        "source_id": "secondary-report_2415"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_313.",
+        "source_id": "secondary-report_2416"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_313.",
+        "source_id": "secondary-report_2417"
+      }
+    ],
+    "rationale": "Deterministic fallback after the agent failed. Fund only eligible placements with confirmed qualifying outcomes and cost, a confirmed secondary pass under the exact operator, a resolvable current limit, and a positive cap. Each allocation stops at the tightest applicable cap; unsupported budget remains unallocated.",
+    "unallocated_budget_usd": 0.0
+  },
+  "provider": "Google Gemini API",
+  "request_count": 0,
+  "started_at": "2026-12-13T11:44:49Z",
+  "status": "completed_with_fallback",
+  "token_counts": {
+    "input_tokens": 0,
+    "model_responses": 0,
+    "output_tokens": 0,
+    "thought_tokens": 0,
+    "total_tokens": 0
+  }
+}

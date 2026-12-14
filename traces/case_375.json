@@ -1,0 +1,143 @@
+{
+  "api_attempts": 0,
+  "case_id": "case_375",
+  "fallback": true,
+  "fallback_filter_counts": {
+    "confirmed_outcomes_and_cost": 2,
+    "confirmed_secondary_pass": 2,
+    "current_limits_resolved": 2,
+    "eligible_ad_scope_pairs": 2,
+    "positive_cap": 2
+  },
+  "fallback_gate_errors": [],
+  "fallback_reason": "wall_clock_deadline_fallback",
+  "finished_at": "2026-12-13T11:44:49Z",
+  "model": "gemini-3.5-flash-lite",
+  "plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "allocation_usd": 82.0,
+        "scope": {
+          "scope_id": "scope_1415"
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "allocation_usd": 63.0,
+        "scope": {
+          "scope_id": "scope_1416"
+        }
+      }
+    ],
+    "comparisons_json": [],
+    "creative_recommendations_json": [],
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "primary": {
+          "name": "cost_per_outcome",
+          "status": "confirmed",
+          "unit": "USD",
+          "value": 6.5118
+        },
+        "qualifying_outcomes": 102,
+        "scope": {
+          "scope_id": "scope_1415"
+        },
+        "secondary": {
+          "limit": 10.0,
+          "meets_limit": true,
+          "name": "post_publish_verification_failure_rate",
+          "operator": "<=",
+          "status": "confirmed",
+          "unit": "percent",
+          "value": 7.6923
+        },
+        "spend_usd": 664.2
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "primary": {
+          "name": "cost_per_outcome",
+          "status": "confirmed",
+          "unit": "USD",
+          "value": 10.0636
+        },
+        "qualifying_outcomes": 66,
+        "scope": {
+          "scope_id": "scope_1416"
+        },
+        "secondary": {
+          "limit": 10.0,
+          "meets_limit": true,
+          "name": "post_publish_verification_failure_rate",
+          "operator": "<=",
+          "status": "confirmed",
+          "unit": "percent",
+          "value": 7.4468
+        },
+        "spend_usd": 664.2
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_375.",
+        "source_id": "ad-limit_554"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_375.",
+        "source_id": "ad-limit_555"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_375.",
+        "source_id": "case_375"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_375.",
+        "source_id": "delivery_2420"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_375.",
+        "source_id": "delivery_2421"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_375.",
+        "source_id": "outcome-report_5076"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_375.",
+        "source_id": "outcome-report_5078"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_375.",
+        "source_id": "scope_1415"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_375.",
+        "source_id": "scope_1416"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_375.",
+        "source_id": "secondary-report_2431"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_375.",
+        "source_id": "secondary-report_2432"
+      }
+    ],
+    "rationale": "Deterministic fallback after the agent failed. Fund only eligible placements with confirmed qualifying outcomes and cost, a confirmed secondary pass under the exact operator, a resolvable current limit, and a positive cap. Each allocation stops at the tightest applicable cap; unsupported budget remains unallocated.",
+    "unallocated_budget_usd": 0.0
+  },
+  "provider": "Google Gemini API",
+  "request_count": 0,
+  "started_at": "2026-12-13T11:44:49Z",
+  "status": "completed_with_fallback",
+  "token_counts": {
+    "input_tokens": 0,
+    "model_responses": 0,
+    "output_tokens": 0,
+    "thought_tokens": 0,
+    "total_tokens": 0
+  }
+}

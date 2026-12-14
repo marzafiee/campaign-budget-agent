@@ -1,0 +1,136 @@
+{
+  "api_attempts": 0,
+  "case_id": "case_612",
+  "fallback": true,
+  "fallback_filter_counts": {
+    "confirmed_outcomes_and_cost": 2,
+    "confirmed_secondary_pass": 2,
+    "current_limits_resolved": 2,
+    "eligible_ad_scope_pairs": 2,
+    "positive_cap": 2
+  },
+  "fallback_gate_errors": [],
+  "fallback_reason": "wall_clock_deadline_fallback",
+  "finished_at": "2026-12-13T11:44:49Z",
+  "model": "gemini-3.5-flash-lite",
+  "plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_197",
+        "allocation_usd": 145.0,
+        "scope": {
+          "scope_id": "scope_1371"
+        }
+      }
+    ],
+    "comparisons_json": [],
+    "creative_recommendations_json": [],
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_196",
+        "primary": {
+          "name": "cost_per_outcome",
+          "status": "confirmed",
+          "unit": "USD",
+          "value": 13.0383
+        },
+        "qualifying_outcomes": 46,
+        "scope": {
+          "scope_id": "scope_1371"
+        },
+        "secondary": {
+          "limit": 10.0,
+          "meets_limit": true,
+          "name": "number_transfer_failure_rate",
+          "operator": "<=",
+          "status": "confirmed",
+          "unit": "percent",
+          "value": 7.3529
+        },
+        "spend_usd": 599.76
+      },
+      {
+        "ad_variant_id": "ad_197",
+        "primary": {
+          "name": "cost_per_outcome",
+          "status": "confirmed",
+          "unit": "USD",
+          "value": 11.3162
+        },
+        "qualifying_outcomes": 53,
+        "scope": {
+          "scope_id": "scope_1371"
+        },
+        "secondary": {
+          "limit": 10.0,
+          "meets_limit": true,
+          "name": "number_transfer_failure_rate",
+          "operator": "<=",
+          "status": "confirmed",
+          "unit": "percent",
+          "value": 6.4516
+        },
+        "spend_usd": 599.76
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_612.",
+        "source_id": "ad-limit_802"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_612.",
+        "source_id": "case_612"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_612.",
+        "source_id": "delivery_2360"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_612.",
+        "source_id": "delivery_2361"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_612.",
+        "source_id": "outcome-report_4956"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_612.",
+        "source_id": "outcome-report_4958"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_612.",
+        "source_id": "outcome-report_5228"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_612.",
+        "source_id": "outcome-report_5229"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_612.",
+        "source_id": "scope_1371"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_612.",
+        "source_id": "secondary-report_2371"
+      },
+      {
+        "detail": "Cutoff-filtered dossier evidence for case_612.",
+        "source_id": "secondary-report_2372"
+      }
+    ],
+    "rationale": "Deterministic fallback after the agent failed. Fund only eligible placements with confirmed qualifying outcomes and cost, a confirmed secondary pass under the exact operator, a resolvable current limit, and a positive cap. Each allocation stops at the tightest applicable cap; unsupported budget remains unallocated.",
+    "unallocated_budget_usd": 0.0
+  },
+  "provider": "Google Gemini API",
+  "request_count": 0,
+  "started_at": "2026-12-13T11:44:49Z",
+  "status": "completed_with_fallback",
+  "token_counts": {
+    "input_tokens": 0,
+    "model_responses": 0,
+    "output_tokens": 0,
+    "thought_tokens": 0,
+    "total_tokens": 0
+  }
+}
